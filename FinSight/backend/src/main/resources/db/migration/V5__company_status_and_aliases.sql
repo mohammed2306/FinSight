@@ -1,0 +1,10 @@
+UPDATE companies SET aliases='Reliance,RIL', ir_url='https://www.ril.com/investors/financial-reporting' WHERE symbol='RELIANCE';
+UPDATE companies SET aliases='TCS,Tata Consultancy', ir_url='https://www.tcs.com/investor-relations' WHERE symbol='TCS';
+UPDATE companies SET aliases='Wipro', ir_url='https://www.wipro.com/investors/' WHERE symbol='WIPRO';
+UPDATE companies SET aliases='Cipla', ir_url='https://www.cipla.com/investors/financials' WHERE symbol='CIPLA';
+UPDATE companies SET aliases='Airtel,Bharti Airtel', ir_url='https://www.airtel.in/about-bharti/equity/results' WHERE symbol='BHARTIARTL';
+UPDATE companies SET aliases='Metro,Metro Brands', ir_url='https://www.metrobrands.com/investor-relations' WHERE symbol='METROBRAND';
+UPDATE companies SET aliases='Aster DM,Aster', ir_url='https://www.asterdmhealthcare.com/investors' WHERE symbol='ASTERDM';
+UPDATE companies SET aliases='Wockhardt', ir_url='https://www.wockhardt.com/investors/' WHERE symbol='WOCKPHARMA';
+UPDATE companies SET aliases='HDFC,HDFC Bank', ir_url='https://www.hdfcbank.com/personal/about-us/investor-relations/financial-results' WHERE symbol='HDFCBANK';
+UPDATE companies SET aliases='L&T,Larsen and Toubro,Larsen & Toubro', ir_url='https://investors.larsentoubro.com/Quarterly-Results.aspx' WHERE symbol='LT';

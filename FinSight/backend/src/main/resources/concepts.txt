@@ -1,0 +1,15 @@
+NET_PROFIT=net profit|net income|profit after tax|pat|profit for the period|profit for the year|net profit after tax
+REVENUE=revenue from operations|revenue|net sales|sales|turnover|operating revenue|interest earned|income from operations
+TOTAL_INCOME=total income|total revenue
+EBITDA=ebitda|operating profit before depreciation|earnings before interest tax depreciation and amortization|earnings before interest taxes depreciation and amortization
+OPERATING_PROFIT=operating profit|ebit|profit from operations
+PROFIT_BEFORE_TAX=profit before tax|pbt|profit before exceptional items and tax
+TOTAL_EXPENSES=total expenses|total expenditure|expenses|expenditure
+BORROWINGS=borrowings|debt|total debt|total borrowings
+EPS=eps|earnings per share|basic eps|diluted eps
+TOTAL_ASSETS=total assets|assets
+TOTAL_LIABILITIES=total liabilities
+EQUITY=total equity|shareholders equity|equity share capital|net worth
+OPERATING_CASH_FLOW=operating cash flow|cash flow from operating activities|net cash from operating activities
+INVESTING_CASH_FLOW=investing cash flow|cash flow from investing activities|net cash from investing activities
+FINANCING_CASH_FLOW=financing cash flow|cash flow from financing activities|net cash from financing activities
